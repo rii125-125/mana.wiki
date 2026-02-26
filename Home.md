@@ -37,7 +37,7 @@ This is terminology used in mana.<br/>
 [English](manaTerminology/(en)mana-terminology.md) | [French](manaTerminology/(fr)mana-terminology.md) | [Japanese](manaTerminology/(jp)mana-terminology.md)
 
 ## ROADMAP
-For details, check out the [ROADMAP](mana development roadmap)!
+For details, check out the [ROADMAP](mana-development-roadmap)!
 
 ## Language
 ![Rust](https://img.shields.io/badge/rust-v1.70%2B-blue?logo=rust)
